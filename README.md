@@ -40,11 +40,11 @@ FindIt gives the whole campus one searchable place to report and find items. A p
 
 | Browse items | Post an item |
 |---|---|
-| <img src="docs/screenshots/browse.jpg" alt="Browse items"> | <img src="docs/screenshots/post_form.jpg" alt="Post an item"> |
+| <img src="browse.png" alt="Browse items"> | <img src="post_form.png" alt="Post an item"> |
 
 | Claim form | Claim approval |
 |---|---|
-| <img src="docs/screenshots/claim_form.jpg" alt="Claim form"> | <img src="docs/screenshots/claims_review.jpg" alt="Poster reviews a claim"> |
+| <img src="claim_form.png" alt="Claim form"> | <img src="claims_review.png" alt="Poster reviews a claim"> |
 
 ## Tech Stack
 
