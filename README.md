@@ -12,7 +12,7 @@ FindIt is a web portal where students report lost items, post found items, and g
 *(The free server may take about 30 seconds to wake up on the first visit.)*
 
 <p align="center">
-  <img src="docs/screenshots/landing_home.jpg" alt="FindIt landing page" width="85%">
+  <img src="landing_home.jpg" alt="FindIt landing page" width="85%">
 </p>
 
 ## The Problem
