@@ -87,7 +87,7 @@ FindIt/
 
 ```bash
 git clone https://github.com/Gouri-Pawar/FindIt.git
-cd FindIt
+cd FindIt/lostfound
 
 # create the database
 createdb lostfound
