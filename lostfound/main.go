@@ -23,6 +23,7 @@ func main() {
 	r.StaticFile("/manifest.json", "./web/manifest.json")
 	r.StaticFile("/sw.js", "./web/sw.js")   // must be served from "/" so it covers the whole site
 	r.Static("/icons", "./web/icons")
+	r.StaticFile("/chat.js", "./web/chat.js")
 
 	r.GET("/health", func(c *gin.Context) {
 		c.JSON(200, gin.H{"status": "ok"})
@@ -47,6 +48,7 @@ func main() {
 	protected := r.Group("/", auth.RequireAuth())
 	{
 		protected.GET("/me", handlers.Me)
+		protected.POST("/chat", handlers.Chat)
 		protected.POST("/items", handlers.CreateItem)
 		protected.PUT("/items/:id", handlers.UpdateItem)
 		protected.DELETE("/items/:id", handlers.DeleteItem)
